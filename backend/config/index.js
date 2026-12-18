@@ -37,7 +37,7 @@ export const config = {
 
   geocoder: {
     url: 'https://nominatim.openstreetmap.org/search',
-    userAgent: process.env.NOMINATIM_USER_AGENT || 'Pravah/0.2 (hackathon prototype)',
+    userAgent: process.env.NOMINATIM_USER_AGENT || 'PravahWaterApp/1.0 (contact: abhishekkaushal2526@gmail.com)',
     // left,top,right,bottom — a box around Gurugram district
     viewbox: '76.80,28.62,77.25,28.30',
   },
